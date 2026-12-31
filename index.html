@@ -65,7 +65,12 @@
         color: #f4f6fb;
         background: transparent;
       }
-      .package-download { margin: 8px 0 0; }
+      .tweak-download {
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px solid #8796d4;
+      }
+      .tweak-download:focus { outline: 2px solid #b7c5ff; outline-offset: 3px; }
       .repo-url {
         display: inline-block;
         max-width: 100%;
@@ -126,29 +131,26 @@
       </section>
 
       <h2 class="section-title">Tweaks</h2>
+      <p>Tap a published tweak name to download its .deb file.</p>
       <section class="card">
         <span class="badge">iOS 15+</span>
-        <h2>DynamicNotch</h2>
+        <h2><a class="tweak-download" href="debs/DynamicNotch.deb" download>DynamicNotch</a></h2>
         <p>Now Playing artwork, track details, and playback controls in a Dynamic Island-style overlay.</p>
-        <p class="package-download"><a href="debs/DynamicNotch.deb" download>Download DynamicNotch (.deb)</a></p>
       </section>
       <section class="card">
         <span class="badge">iOS 15+</span>
-        <h2>StandBy</h2>
+        <h2><a class="tweak-download" href="debs/StandBy.deb" download>StandBy</a></h2>
         <p>A charging clock for landscape, with an optional photo in Settings.</p>
-        <p class="package-download"><a href="debs/StandBy.deb" download>Download StandBy (.deb)</a></p>
       </section>
       <section class="card">
         <span class="badge">iOS 15+</span>
-        <h2>SplitScreen</h2>
+        <h2><a class="tweak-download" href="debs/SplitScreen.deb" download>SplitScreen</a></h2>
         <p>An experimental two-app landscape view. Compatibility is not guaranteed.</p>
-        <p class="package-download"><a href="debs/SplitScreen.deb" download>Download SplitScreen (.deb)</a></p>
       </section>
       <section class="card">
         <span class="badge">iOS 15+</span>
-        <h2>NotificationSummary</h2>
+        <h2><a class="tweak-download" href="debs/NotificationSummary.deb" download>NotificationSummary</a></h2>
         <p>Optional AI summaries for notification groups. Notification text is sent to your selected provider only after you enable it.</p>
-        <p class="package-download"><a href="debs/NotificationSummary.deb" download>Download NotificationSummary (.deb)</a></p>
       </section>
       <section class="card">
         <span class="badge">iOS 12 · Source preview</span>
