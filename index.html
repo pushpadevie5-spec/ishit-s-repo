@@ -3,16 +3,191 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DynamicNotch Sileo Repository</title>
+    <meta name="theme-color" content="#111827">
+    <link rel="icon" href="CydiaIcon.png">
+    <title>Ishit's Repo</title>
+    <style>
+      * { box-sizing: border-box; }
+      html { background: #101522; }
+      body {
+        margin: 0;
+        padding: 24px 16px;
+        color: #f4f6fb;
+        background: #101522;
+        font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+        -webkit-text-size-adjust: 100%;
+      }
+      .page { width: 100%; max-width: 760px; margin: 0 auto; }
+      .hero, .card {
+        border: 1px solid #293247;
+        border-radius: 20px;
+        background: #171f30;
+      }
+      .hero { padding: 26px 22px; text-align: center; }
+      .repo-icon {
+        display: block;
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 14px;
+        border-radius: 18px;
+      }
+      h1 { margin: 0; font-size: 30px; line-height: 1.2; }
+      h2 { margin: 0 0 8px; font-size: 20px; }
+      p { margin: 10px 0; color: #c6cede; }
+      .eyebrow {
+        margin: 0 0 8px;
+        color: #a9b8ff;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+      }
+      .buttons { margin: 20px 0 8px; }
+      .button {
+        display: inline-block;
+        min-height: 44px;
+        margin: 4px;
+        padding: 11px 18px;
+        border: 0;
+        border-radius: 12px;
+        color: #101522;
+        background: #b7c5ff;
+        font: inherit;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        -webkit-appearance: none;
+      }
+      .button-secondary {
+        border: 1px solid #46536e;
+        color: #f4f6fb;
+        background: transparent;
+      }
+      .repo-url {
+        display: inline-block;
+        max-width: 100%;
+        padding: 8px 12px;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+        border: 1px solid #34405a;
+        border-radius: 8px;
+        color: #e4e9ff;
+        background: #111827;
+        font-family: Menlo, Monaco, monospace;
+        font-size: 14px;
+      }
+      .section-title { margin: 26px 4px 12px; }
+      .card { margin: 10px 0; padding: 18px; }
+      .card-header { margin-bottom: 4px; }
+      .badge {
+        display: inline-block;
+        margin: 0 0 7px;
+        padding: 3px 9px;
+        border-radius: 999px;
+        color: #dce4ff;
+        background: #2b3857;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .notice {
+        padding: 12px 14px;
+        border-left: 3px solid #ffcc80;
+        border-radius: 4px;
+        background: #25283a;
+      }
+      ol { padding-left: 22px; color: #c6cede; }
+      li { margin: 8px 0; }
+      a { color: #c3ceff; }
+      .footer { margin: 22px 4px 6px; color: #9da8bb; font-size: 13px; }
+      @media (max-width: 420px) {
+        body { padding: 14px 12px; }
+        .hero { padding: 22px 14px; }
+        h1 { font-size: 26px; }
+        .button { display: block; margin: 8px 0; }
+      }
+    </style>
   </head>
   <body>
-    <img src="CydiaIcon.png" width="96" height="96" alt="Ishit’s Repo icon">
-    <h1>DynamicNotch Sileo Repository</h1>
-    <p>Install the <a href="https://raw.githubusercontent.com/pushpadevie5-spec/ishit-s-repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/debs/DynamicNotch-keyring.deb">updated repository keyring package</a> first, then add this source in Sileo:</p>
-    <code>https://pushpadevie5-spec.github.io/ishit-s-repo/</code>
-    <p>This stable source serves the latest signed package index whenever you refresh Sileo.</p>
-    <p>DynamicNotch, StandBy, experimental SplitScreen, and NotificationSummary are separate rootless tweaks for arm64 iPhones.</p>
-    <p>DynamicNotch shows Now Playing track info and artwork with playback controls. It relies on private iOS media APIs and is not tested on every device or iOS version.</p>
-    <p><strong>Warning:</strong> SplitScreen uses private iOS APIs and may fail, crash, or render apps incorrectly. It is not tested on every app or device.</p>
+    <main class="page">
+      <section class="hero" aria-labelledby="page-title">
+        <img class="repo-icon" src="CydiaIcon.png" width="80" height="80" alt="">
+        <p class="eyebrow">Ishit's Repo</p>
+        <h1 id="page-title">Make your iPhone yours.</h1>
+        <p>Add the source to Sileo, then choose the tweaks that fit your device.</p>
+        <div class="buttons">
+          <a class="button" href="sileo://source/https://pushpadevie5-spec.github.io/ishit-s-repo/">Add Repo</a>
+          <button class="button button-secondary" id="copy-repo" type="button">Copy Repo URL</button>
+        </div>
+        <code class="repo-url" id="repo-url">https://pushpadevie5-spec.github.io/ishit-s-repo/</code>
+        <p id="copy-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <h2 class="section-title">Tweaks</h2>
+      <section class="card">
+        <span class="badge">iOS 15+</span>
+        <h2>DynamicNotch</h2>
+        <p>Now Playing artwork, track details, and playback controls in a Dynamic Island-style overlay.</p>
+      </section>
+      <section class="card">
+        <span class="badge">iOS 15+</span>
+        <h2>StandBy</h2>
+        <p>A charging clock for landscape, with an optional photo in Settings.</p>
+      </section>
+      <section class="card">
+        <span class="badge">iOS 15+</span>
+        <h2>SplitScreen</h2>
+        <p>An experimental two-app landscape view. Compatibility is not guaranteed.</p>
+      </section>
+      <section class="card">
+        <span class="badge">iOS 15+</span>
+        <h2>NotificationSummary</h2>
+        <p>Optional AI summaries for notification groups. Notification text is sent to your selected provider only after you enable it.</p>
+      </section>
+      <section class="card">
+        <span class="badge">iOS 12 · Source preview</span>
+        <h2>ChargingGlow</h2>
+        <p>A soft animated charging ring and battery percentage for the lock screen. Its source targets iOS 12; an installable package is not published yet.</p>
+      </section>
+
+      <h2 class="section-title">Set up the source</h2>
+      <section class="card">
+        <p class="notice"><strong>First time here?</strong> Install the repository keyring before adding the source, so Sileo can verify its signed packages.</p>
+        <ol>
+          <li><a href="https://raw.githubusercontent.com/pushpadevie5-spec/ishit-s-repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/debs/DynamicNotch-keyring.deb">Download the repository keyring</a> and install it with Filza or Sileo.</li>
+          <li>Tap <strong>Add Repo</strong> above. If Sileo does not open, copy the URL and add it from Sileo → Sources → +.</li>
+          <li>Refresh the source and install compatible packages. The currently published packages require iOS 15 or later.</li>
+        </ol>
+        <p><strong>Device support:</strong> The published tweaks target rootless arm64 iPhones. Check each package's compatibility before installing.</p>
+      </section>
+      <p class="footer">Some tweaks use private iOS APIs and may be unstable. Back up your device before installing jailbreak software.</p>
+    </main>
+    <script>
+      (function () {
+        var button = document.getElementById("copy-repo");
+        var status = document.getElementById("copy-status");
+        var url = document.getElementById("repo-url").textContent;
+
+        button.addEventListener("click", function () {
+          var copied = false;
+          var field = document.createElement("textarea");
+          field.value = url;
+          field.setAttribute("readonly", "");
+          field.style.position = "absolute";
+          field.style.left = "-9999px";
+          document.body.appendChild(field);
+          field.select();
+          try {
+            copied = document.execCommand("copy");
+          } finally {
+            document.body.removeChild(field);
+          }
+          status.textContent = copied
+            ? "Repository URL copied."
+            : "Copy this repository URL: " + url;
+        });
+      }());
+    </script>
   </body>
 </html>
