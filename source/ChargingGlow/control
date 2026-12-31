@@ -1,0 +1,9 @@
+Package: com.pushpadevie5.chargingglow
+Name: ChargingGlow
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: A soft animated charging ring and battery percentage on the iOS 12 lock screen.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate

@@ -13,6 +13,11 @@ iOS 15 or later:
 - **NotificationSummary** can summarize notification groups with Gemini or
   Groq after you explicitly enable it and provide an API key in SpringBoard.
 
+**ChargingGlow** is a separate iOS 12 / arm64 rootful tweak source under
+`source/ChargingGlow`. It adds an animated lock-screen charging ring and
+battery percentage. The source has not yet been built against an iOS 12 SDK or
+tested on-device, so it is not included in the published package index.
+
 Install any combination. The iPhone 7 Plus has no physical notch; DynamicNotch
 is a software overlay. Its media display uses private iOS MediaRemote APIs and
 has not been tested on an iPhone 7 Plus running iOS 15.8.8. Playback display
@@ -36,8 +41,9 @@ source:
 1. [Download and install the updated keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/ishit-s-repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/debs/DynamicNotch-keyring.deb)
    with Filza or Sileo. It contains the current archive key and retains the
    previous key for compatibility.
-2. If you already added the earlier repository source, remove it. Open
-   **Sileo → Sources → +** and add this stable source:
+2. Tap **Add Repo** on the repository page. If Sileo does not open, remove
+   any earlier source and add this stable source from
+   **Sileo → Sources → +**:
 
    `https://pushpadevie5-spec.github.io/ishit-s-repo/`
 
